@@ -1,0 +1,57 @@
+{
+    "version": 1,
+    "name": "sufganozaur",
+    "maps": [
+        {
+            "name": "Move",
+            "id": "07867b0d-26fa-4df1-b036-b688503bb249",
+            "actions": [
+                {
+                    "name": "Jump",
+                    "type": "Value",
+                    "id": "f10bde09-5da5-44f0-b7e8-392c021b0031",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                },
+                {
+                    "name": "Duck",
+                    "type": "Value",
+                    "id": "b0935051-2e68-4587-9de9-f82aed2f04cf",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "814a14e6-1bb8-43cb-a390-ddb2c90cba7a",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "66f87973-176f-4e74-ade7-4f7133a59c69",
+                    "path": "<Keyboard>/downArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Duck",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
