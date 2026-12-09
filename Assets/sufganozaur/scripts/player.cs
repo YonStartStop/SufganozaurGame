@@ -31,6 +31,10 @@ public class player : MonoBehaviour
 
     void Start()
     {
+        // היתחול מחדש של הספרייט בתחילת המשחק כדי שהוא יעשה render כמו שצריך
+        playerSprite = GetComponent<SpriteRenderer>();
+        playerSprite.sprite = Ducking;
+        playerSprite.sprite = Standing;
         // בתחילת המשחק, הקוליידר של העמידה מופעל והקוליידר של הכיפוף כבוי
         normalCollider.enabled = true; 
         duckingCollider.enabled = false;
